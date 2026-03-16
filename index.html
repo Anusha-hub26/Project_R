@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Golden Spoon Restaurant</title>
+
+<style>
+
+/* BODY */
+
+body{
+margin:0;
+font-family:Segoe UI;
+background:#0f0f0f;
+color:white;
+}
+
+/* NAV */
+
+nav{
+background:#000;
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-size:18px;
+}
+
+nav a:hover{
+color:#ffc107;
+}
+
+/* HERO */
+
+.hero{
+height:90vh;
+background:url("https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:60px;
+background:rgba(0,0,0,0.6);
+padding:10px 25px;
+border-radius:8px;
+}
+
+/* Flying Pizza */
+
+.pizza{
+position:absolute;
+width:120px;
+animation:fly 10s linear infinite;
+}
+
+@keyframes fly{
+
+0%{left:-150px; top:100px;}
+50%{left:50%; top:50px;}
+100%{left:110%; top:120px;}
+
+}
+
+/* SECTION */
+
+.section{
+padding:70px 20px;
+text-align:center;
+}
+
+.section h2{
+color:#ffc107;
+margin-bottom:30px;
+}
+
+/* STORY */
+
+.story{
+max-width:800px;
+margin:auto;
+font-size:18px;
+line-height:1.6;
+}
+
+/* MENU GRID */
+
+.menu{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+max-width:1100px;
+margin:auto;
+}
+
+/* MENU CARD */
+
+.card{
+position:relative;
+overflow:hidden;
+border-radius:10px;
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+/* Hover reveal */
+
+.overlay{
+position:absolute;
+bottom:0;
+background:rgba(0,0,0,0.7);
+width:100%;
+transform:translateY(100%);
+transition:0.4s;
+padding:15px;
+}
+
+.card:hover .overlay{
+transform:translateY(0);
+}
+
+.price{
+color:#ffc107;
+font-weight:bold;
+}
+
+/* MENU LIST STYLE */
+
+.menu-list{
+max-width:600px;
+margin:auto;
+text-align:left;
+font-size:18px;
+}
+
+.menu-item{
+display:flex;
+justify-content:space-between;
+border-bottom:1px dashed #555;
+padding:10px 0;
+}
+
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+max-width:1100px;
+margin:auto;
+}
+
+.gallery img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:10px;
+}
+
+/* ORDER */
+
+.order-btn{
+background:#25D366;
+padding:15px 25px;
+color:white;
+text-decoration:none;
+border-radius:6px;
+font-size:18px;
+}
+
+/* CONTACT */
+
+.contact p{
+margin:6px;
+}
+
+/* FOOTER */
+
+footer{
+background:#000;
+padding:30px;
+text-align:center;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#story">Story</a>
+<a href="#menu">Menu</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+<!-- HERO -->
+
+<div class="hero">
+
+<h1>Golden Spoon Restaurant</h1>
+
+<img class="pizza" src="https://cdn-icons-png.flaticon.com/512/3132/3132693.png">
+
+</div>
+
+<!-- STORY -->
+
+<div class="section" id="story">
+
+<h2>Our Story</h2>
+
+<div class="story">
+
+Golden Spoon Restaurant was founded with one mission:  
+to bring authentic flavors and unforgettable dining experiences.
+
+Our chefs prepare every dish with fresh ingredients and passion.  
+From traditional biryani to modern fusion dishes, we serve meals that delight every customer.
+
+</div>
+
+</div>
+
+<!-- MENU CARDS -->
+
+<div class="section" id="menu">
+
+<h2>Popular Dishes</h2>
+
+<div class="menu">
+
+<div class="card">
+
+<img src="OIP.webp">
+
+<div class="overlay">
+
+<h3>Chicken Biryani</h3>
+
+<p class="price">₹250</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=800&q=80">
+
+<div class="overlay">
+
+<h3>Paneer Butter Masala</h3>
+
+<p class="price">₹220</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="OIP1.webp">
+
+<div class="overlay">
+
+<h3>Veg Noodles</h3>
+
+<p class="price">₹180</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- BEAUTIFUL MENU LIST -->
+
+<div class="section">
+
+<h2>Our Menu</h2>
+
+<div class="menu-list">
+
+<div class="menu-item">
+<span>Chicken Biryani</span>
+<span>₹250</span>
+</div>
+
+<div class="menu-item">
+<span>Paneer Butter Masala</span>
+<span>₹220</span>
+</div>
+
+<div class="menu-item">
+<span>Veg Noodles</span>
+<span>₹180</span>
+</div>
+
+<div class="menu-item">
+<span>Cheese Burger</span>
+<span>₹200</span>
+</div>
+
+<div class="menu-item">
+<span>Masala Dosa</span>
+<span>₹120</span>
+</div>
+
+</div>
+
+</div>
+
+<!-- GALLERY -->
+
+<div class="section" id="gallery">
+
+<h2>Food Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=800&q=80">
+
+<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80">
+
+<img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=800&q=80">
+
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80">
+
+</div>
+
+</div>
+
+<!-- ORDER -->
+
+<div class="section">
+
+<h2>Order Online</h2>
+
+<a class="order-btn" href="https://wa.me/919999999999">
+
+Order on WhatsApp
+
+</a>
+
+</div>
+
+<!-- CONTACT -->
+
+<div class="section contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<p>📍 Nellore, Andhra Pradesh</p>
+
+<p>📞 +91 6302629991</p>
+
+<p>📧 goldenspoon@email.com</p>
+
+</div>
+
+<footer>
+
+© 2026 Golden Spoon Restaurant
+
+</footer>
+
+</body>
+</html>
